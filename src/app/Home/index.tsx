@@ -113,7 +113,7 @@ export function Home() {
         />
         <Button title='Registar Evento' onPress={handleAdd} />
       </View>
-
+      
       <View style={styles.content}>
         <View style={styles.header}>
           {FILTER_STATUS.map((status) => (
@@ -125,8 +125,8 @@ export function Home() {
             />
           ))}
 
-          <TouchableOpacity style={styles.clearButton} onPress={handleClear}>
-            <Text style={styles.clearText}>Limpar</Text>
+          <TouchableOpacity style={styles.Trash} onPress={handleClear}>
+            
           </TouchableOpacity>
         </View>
 

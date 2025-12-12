@@ -10,7 +10,7 @@ export const styles = StyleSheet.create({
   TopHeader:{
   backgroundColor: '#112B11',
   width: '100%',
-  height: 80,
+  height: 70,
   fontSize: 24,
   alignItems: 'center',
   justifyContent: 'center',
@@ -54,7 +54,8 @@ export const styles = StyleSheet.create({
     borderBottomColor: '#E4E6EC',
     paddingBottom: 12,
   },
-  clearButton: {
+  Trash: {
+    
     marginLeft: 'auto',
   },
   clearText: {

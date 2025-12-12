@@ -20,7 +20,7 @@ export function Item({ data, onRemove, onStatus }: Props) {
   return (
     <View style={styles.container}>
       <TouchableOpacity activeOpacity={0.8} onPress={onStatus}>
-        <StatusIcon status={data.status} />
+        
       </TouchableOpacity>
 
       <Text style={styles.description}>{data.description}</Text>
