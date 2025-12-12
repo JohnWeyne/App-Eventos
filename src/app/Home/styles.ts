@@ -3,13 +3,32 @@ import { StyleSheet } from 'react-native';
 export const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#D0D2D8',
+    backgroundColor: '#ffffffff',
     alignItems: 'center',
     paddingTop: 62,
   },
+  TopHeader:{
+  backgroundColor: '#112B11',
+  width: '100%',
+  height: 80,
+  fontSize: 24,
+  alignItems: 'center',
+  justifyContent: 'center',
+  
+  },
+
+  TopHeaderText:{
+    color: '#ffffff',
+    fontSize: 24,
+    fontWeight: 'bold',
+    
+    fontFamily: 'PlusJakartaSans-Bold',
+  },
+
   logo: {
-    height: 34,
-    width: 134,
+    marginTop: 16,
+    height: 104,
+    width: 109,
   },
   form: {
     width: '100%',

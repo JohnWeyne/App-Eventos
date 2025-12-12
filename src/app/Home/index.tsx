@@ -100,15 +100,18 @@ export function Home() {
 
   return (
     <View style={styles.container}>
-      <Image source={require('@/assets/logo.png')} style={styles.logo} />
+      <View style={styles.TopHeader}>
+        <Text style={styles.TopHeaderText}>Events app</Text>
+      </View>
+      <Image source={require('@/assets/logo_fpo1.png')} style={styles.logo} />
 
       <View style={styles.form}>
         <Input
-          placeholder='O que você deseja comprar?'
+          placeholder='Nome do Evento'
           onChangeText={setDescription}
           value={description}
         />
-        <Button title='Adicionar' onPress={handleAdd} />
+        <Button title='Registar Evento' onPress={handleAdd} />
       </View>
 
       <View style={styles.content}>
